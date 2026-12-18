@@ -181,6 +181,7 @@ export function HeroSection() {
                   >
                     {line}
                   </motion.span>
+                  {idx < HEADLINE_LINES.length - 1 ? " " : null}
                 </span>
               ))}
             </h1>

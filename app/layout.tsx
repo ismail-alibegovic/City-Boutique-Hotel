@@ -81,6 +81,12 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter+Tight:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&display=swap"
           rel="stylesheet"
         />
+        {/* Without JavaScript the preloader can never finish, so hide it. */}
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html: "<style>.site-preloader{display:none!important}</style>",
+          }}
+        />
       </head>
       <body
         className="min-h-full flex flex-col bg-[#FFFFFF] text-[#171715]"

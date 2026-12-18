@@ -36,6 +36,7 @@ export function TextReveal({
         {lines.map((line, idx) => (
           <span key={idx} className={cn("block", lineClassName)}>
             {line}
+            {idx < lines.length - 1 ? " " : null}
           </span>
         ))}
       </Component>
@@ -84,6 +85,7 @@ export function TextReveal({
               >
                 {line}
               </motion.span>
+              {idx < lines.length - 1 ? " " : null}
             </span>
           ))}
         </motion.span>

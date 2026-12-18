@@ -181,7 +181,7 @@ export default function FacilitiesPage() {
                   Seamless Stay
                 </p>
                 <h2 className="font-editorial text-[30px] sm:text-[42px] font-normal text-[#171715] leading-[1.1] tracking-[-0.03em]">
-                  Every Essential,
+                  Every Essential,{" "}
                   <br />
                   Thoughtfully Provided.
                 </h2>

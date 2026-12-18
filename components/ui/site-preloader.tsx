@@ -60,7 +60,7 @@ export function SitePreloader() {
               ease: [0.76, 0, 0.24, 1],
             },
           }}
-          className="fixed inset-0 z-[99999] flex flex-col items-center justify-between bg-[#111512] text-white px-6 py-10 pointer-events-auto select-none"
+          className="site-preloader fixed inset-0 z-[99999] flex flex-col items-center justify-between bg-[#111512] text-white px-6 py-10 pointer-events-auto select-none"
         >
           {/* Top Brand Subtitle */}
           <motion.div

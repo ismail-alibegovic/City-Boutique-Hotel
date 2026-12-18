@@ -324,7 +324,7 @@ export function RoomsAvailabilitySection() {
         <RevealOnScroll delay={0.1} yOffset={20} className="lg:col-span-5 xl:col-span-4 flex flex-col lg:items-end w-full">
           <div className="w-full">
             <h3 className="font-editorial text-[22px] sm:text-[25px] lg:text-[26px] font-normal text-[#171715] leading-[1.2] tracking-[-0.025em] text-left lg:text-right mb-3.5">
-              Check Room Availability
+              Check Room Availability{" "}
               <br />
               <span className="text-[#171715]">On This Calendar</span>
             </h3>
